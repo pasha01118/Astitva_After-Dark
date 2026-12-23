@@ -1,4 +1,8 @@
 import './index.css'
+import { inject } from '@vercel/analytics'
+
+// Initialize Vercel Web Analytics
+inject()
 
 type Recipe = { title: string; category: string; orientation: string; style: string; prompt: string; featured?: boolean }
 
