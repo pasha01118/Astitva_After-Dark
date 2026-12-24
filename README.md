@@ -10,7 +10,7 @@ T2I Image Generator Frontend UI built with Vite, TypeScript, and Tailwind CSS.
 - **Studio Drawers**: Built-in **Workbench** scratch pad, **Prompt Tools** modifiers, **Sentinel** local-first privacy overview, and **Saved Images** archive (persisted in `localStorage`).
 - **Themes & Shortcuts**: Night/Day theme toggle and keyboard shortcuts (`Cmd/Ctrl + Enter` to generate, `Cmd/Ctrl + K` to search, `Esc` to close drawers).
 
-> **Note:** Image generation currently runs in local demo mode — connect your own API endpoint in the `generate()` handler inside [`src/main.tsx`](src/main.tsx). The sample preview also references `/studio-sample.jpg`, which is not bundled in `public/`; add your own image at `public/studio-sample.jpg` if you want the featured preview and demo renders to display an image.
+> **Backend Integration:** Image generation connects to your deployed [`astitva-backend`](https://github.com/tabrezahmed51/astitva-backend) via [`src/astitva.ts`](src/astitva.ts). Set `VITE_API_ORIGIN` (e.g. `https://your-backend.vercel.app`, without `/api`) in Vercel environment variables, or configure it at runtime inside the **Sentinel** drawer. When unset, generation runs in local preview mode. The sample preview references `/studio-sample.jpg`, which is not bundled in `public/`.
 
 ## Tech Stack
 
